@@ -1,0 +1,62 @@
+{
+  "SXT": 0.39716411736214063,
+  "ET_LFOV": 0.08394020090612803,
+  "preprocessing": {
+    "SXT": {
+      "low_pass": 0.39716411736214063,
+      "high_pass_enabled": false,
+      "high_pass": 0.005,
+      "clip": [
+        0.1,
+        100.0
+      ],
+      "mask_enabled": true,
+      "mask": [
+        0.05,
+        99.0
+      ],
+      "mask_dilation": 1,
+      "notch_shape": "line",
+      "notch_x_enabled": false,
+      "notch_y_enabled": false,
+      "notch_x_angle": 0.0,
+      "notch_y_angle": 90.0,
+      "notch_x_width": 0.005,
+      "notch_y_width": 0.005,
+      "notch_x_angular_width": 3.0,
+      "notch_y_angular_width": 3.0,
+      "notch_x_strength": 0.8,
+      "notch_y_strength": 0.8,
+      "direction_min_frequency": 0.0,
+      "direction_max_frequency": 0.71
+    },
+    "ET_LFOV": {
+      "low_pass": 0.08394020090612803,
+      "high_pass_enabled": false,
+      "high_pass": 0.005,
+      "clip": [
+        13.0,
+        100.0
+      ],
+      "mask_enabled": true,
+      "mask": [
+        14.5,
+        99.0
+      ],
+      "mask_dilation": 4,
+      "notch_shape": "wedge",
+      "notch_x_enabled": true,
+      "notch_y_enabled": true,
+      "notch_x_angle": 10.0,
+      "notch_y_angle": 104.4,
+      "notch_x_width": 0.005,
+      "notch_y_width": 0.005,
+      "notch_x_angular_width": 3.8,
+      "notch_y_angular_width": 3.3,
+      "notch_x_strength": 0.66,
+      "notch_y_strength": 0.58,
+      "direction_min_frequency": 0.0,
+      "direction_max_frequency": 0.71
+    }
+  }
+}

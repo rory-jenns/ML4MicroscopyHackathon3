@@ -1,0 +1,10 @@
+numpy
+matplotlib
+tifffile
+mrcfile
+ipywidgets
+ipython
+scipy
+SimpleITK
+ipympl
+scikit-image
