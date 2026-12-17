@@ -6,22 +6,21 @@ requires = [
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hackathon_alignment"
-description = "Package containing tools for Alignment challenge of the ML4Microscopy Hackathon 3"
-license = { file = "LICENSE" }
-dynamic = [
-    "version",
-    "readme",
-]
-authors = [
-    { name = "Thomas Fish", email = "thomas.fish@rfi.ac.uk" },
-]
-classifiers = [
-    "Development Status :: 2 - Pre-Alpha",
-    "Programming Language :: Python :: 3",
-]
+name = "slab10-explore"
+version = "0.1.0"
+description = "Exploration notebooks for the Slab10 cryoET SearchMap and tomograms"
 requires-python = ">=3.11"
 dependencies = [
+    "numpy>=2.0",
+    "matplotlib>=3.8",
+    "mrcfile>=1.5",
+    "tifffile>=2024.1",
+    "scipy>=1.11",
+    "scikit-image>=0.22",
+    "notebook>=7.0",
+    "ipykernel>=6.29",
+    "ipywidgets>=8.1",
+    "ipympl>=0.9",
     "mrcfile",
     "numpy",
     "mdocfile",
@@ -33,9 +32,9 @@ dependencies = [
     "ipympl",
 ]
 
-[project.urls]
-"Source" = "https://github.com/rosalindfranklininstitute/ML4MicroscopyHackathon3"
-"Tracker" = "https://github.com/rosalindfranklininstitute/ML4MicroscopyHackathon3/issues"
+[tool.uv]
+# Notebooks only: nothing to build or install as a package.
+package = false
 
 [tool.setuptools.dynamic]
 readme = { file = "README.md", content-type = "text/markdown" }
