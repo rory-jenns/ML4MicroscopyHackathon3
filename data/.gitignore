@@ -1,0 +1,7 @@
+# Reduce the data uploaded
+*.zip
+2D-cryoSXT-Data/
+# The full-size data
+3D-cryo-ET-Data/Slab10
+# Reduced data size
+# 3D-cryo-ET-Data/Slab10-centre

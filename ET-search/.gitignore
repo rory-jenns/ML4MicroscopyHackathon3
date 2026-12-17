@@ -1,0 +1,10 @@
+# generated files
+.ignore
+.venv
+.pymy_cache
+uv.lock
+
+# custom ignores
+*.sh
+Dockerfile
+
