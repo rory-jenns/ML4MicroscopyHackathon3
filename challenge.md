@@ -17,7 +17,6 @@ hon3
 
 Datasets
 - Both 2D images and 3D volumes have been provided for the cryoSXT and cryoET data.
-- https://zenodo.org/records/25072419
-- https://zenodo.org/records/25104872
-- https://zenodo.org/records/25104929
-- in `./data`
+- Part 1 - https://zenodo.org/records/25072419
+- Part 2 - https://zenodo.org/records/25104872
+- Part 3 - https://zenodo.org/records/25104929
