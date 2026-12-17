@@ -1,0 +1,38 @@
+{
+  "initial": {
+    "scale": 0.14940364092906466,
+    "angle": -90.0,
+    "dx": 0.0,
+    "dy": 0.0
+  },
+  "SXT": {
+    "method": "intensity",
+    "sigma_min": 1.0,
+    "sigma_max": 6.0,
+    "num_scales": 6,
+    "response_threshold": 0.25,
+    "mask_dilation": 2,
+    "polarity": "dark",
+    "threshold": 25.0,
+    "sigma": 1.0,
+    "area": 30,
+    "opening": 0,
+    "closing": 1,
+    "fill": true
+  },
+  "ET": {
+    "method": "intensity",
+    "sigma_min": 1.0,
+    "sigma_max": 6.0,
+    "num_scales": 6,
+    "response_threshold": 0.25,
+    "mask_dilation": 2,
+    "polarity": "dark",
+    "threshold": 25.0,
+    "sigma": 1.0,
+    "area": 30,
+    "opening": 0,
+    "closing": 1,
+    "fill": true
+  }
+}
