@@ -2,7 +2,7 @@
 
 This project is submitted for the [ML4MicroscopyHackathon3](https://kaliningroup.github.io/mic_hackathon_3/), undertaken in person at the Rosalind Franklin Institute. The challenge chosen is given in full in [the challenge description file](challenge.md).
 
-The key details and results of the project are given in the poster [CryoSXT_CryoET_Poster.pdf](./CryoSXT_CryoET_Poster.pdf).
+The key details and results of the project are given in the poster [CryoSXT_CryoET_Poster.pdf](./CryoSXT_CryoET_Poster.pdf). A brief video discussing the project is available (https://youtu.be/UXDctmI-bDs).
 
 ## Setup + Data
 
